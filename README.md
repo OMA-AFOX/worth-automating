@@ -2,7 +2,7 @@
 
 List your team’s repetitive tasks and see which are worth automating first.
 
-**Try it:** https://oma-afox.github.io/arthur-fox-consulting/experiments/worth-automating/
+**Try it:** https://afox.im/experiments/worth-automating/
 
 ## How it works
 
