@@ -1,0 +1,42 @@
+:root { --ink: #2a2118; --soft: #75664f; --paper: #fff6e8; --line: #e3d3b8; --good: #1c7c4a; --bad: #bf3f26; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 400 17px/1.5 "Gill Sans", "Gill Sans Nova", "Trebuchet MS", Calibri, system-ui, sans-serif; }
+header, main { max-width: 1020px; margin: 0 auto; padding: 0 24px; }
+.home { display: inline-block; padding: 18px 0; color: var(--soft); text-decoration: none; font-size: 15px; }
+.home:hover { color: var(--ink); }
+h1 { margin: 12px 0 6px; font-size: clamp(38px, 7vw, 64px); line-height: 1; letter-spacing: -.02em; }
+header p { margin: 0 0 30px; max-width: 52ch; color: var(--soft); }
+main { display: grid; grid-template-columns: 1fr 420px; gap: 48px; align-items: start; padding-bottom: 64px; }
+form { display: grid; gap: 28px; }
+fieldset { border: 0; padding: 0; margin: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 18px; min-width: 0; }
+legend { font-size: 21px; font-weight: 700; padding: 0; margin-bottom: 12px; }
+label { display: block; font-size: 15.5px; color: var(--soft); min-width: 0; }
+.wide { grid-column: 1 / -1; }
+input, select { font: inherit; font-size: 18px; color: var(--ink); background: #fff; border: 1.5px solid var(--line); border-radius: 6px; padding: 10px 12px; width: 100%; margin-top: 5px; height: 48px; min-width: 0; }
+input:focus-visible, select:focus-visible, button:focus-visible, a:focus-visible { outline: 3px solid #e59a2f; outline-offset: 1px; }
+.pair { display: flex; gap: 8px; }
+.pair select { width: auto; flex: 0 0 auto; }
+input[type="range"] { padding: 0; border: 0; background: none; accent-color: var(--good); }
+output { float: right; font-weight: 700; color: var(--ink); }
+.note { margin: 0; font-size: 14.5px; color: var(--soft); }
+.receipt {
+  position: sticky; top: 20px; background: #fff; padding: 30px 28px 34px; font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: 14.5px;
+  filter: drop-shadow(0 8px 18px rgba(86, 58, 18, .16));
+  --z: 9px; clip-path: none; -webkit-mask: conic-gradient(from -45deg at bottom, #0000, #000 1deg 89deg, #0000 90deg) 50% / calc(2 * var(--z)) 100%;
+  mask: conic-gradient(from -45deg at bottom, #0000, #000 1deg 89deg, #0000 90deg) 50% / calc(2 * var(--z)) 100%;
+}
+.receipt p { margin: 0; }
+.task { color: var(--soft); overflow-wrap: anywhere; }
+h2 { font-family: "Gill Sans", "Gill Sans Nova", "Trebuchet MS", Calibri, system-ui, sans-serif; font-size: 32px; line-height: 1.1; margin: 6px 0 8px; }
+dl { margin: 20px 0; border-top: 2px dashed var(--line); }
+dl div { display: flex; justify-content: space-between; gap: 16px; padding: 9px 0; border-bottom: 1px solid #f0e6d4; }
+dt { color: var(--soft); } dd { margin: 0; font-weight: 700; white-space: nowrap; }
+figure { margin: 0 0 18px; } figcaption { font-size: 13px; color: var(--soft); text-align: center; }
+svg { display: block; width: 100%; }
+svg text { font: 12px ui-monospace, Menlo, monospace; fill: var(--soft); } svg .end { font-weight: 700; font-size: 14px; fill: var(--ink); }
+svg .zero { stroke: var(--line); stroke-width: 1.5; } svg path { fill: none; stroke-width: 3.5; stroke-linecap: round; } svg .good { stroke: var(--good); } svg .bad { stroke: var(--bad); } svg circle { fill: #fff; stroke: var(--ink); stroke-width: 2.5; }
+button { font: inherit; font-weight: 700; width: 100%; padding: 13px; border: 1.5px solid var(--ink); border-radius: 6px; background: #fff; color: var(--ink); cursor: pointer; }
+button:hover { background: var(--ink); color: #fff; }
+.cta { padding-top: 16px; text-align: center; } .cta a { color: inherit; font-weight: 700; }
+@media (max-width: 860px) { main { grid-template-columns: 1fr; gap: 32px; } .receipt { position: static; } }
+@media (max-width: 480px) { label:has(.pair) { grid-column: 1 / -1; } }

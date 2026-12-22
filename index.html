@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Worth Automating?</title>
+    <meta name="description" content="See what a repetitive task costs you each year, and how soon automating it would pay for itself." />
+    <meta name="theme-color" content="#fff6e8" />
+    <link rel="icon" type="image/svg+xml" href="./icon.svg" />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header>
+      <a class="home" href="../">← Experiments</a>
+      <h1>Worth automating?</h1>
+      <p>Describe a task your team keeps repeating. The numbers below are only an example, so change them to yours.</p>
+    </header>
+    <main>
+      <form id="form" autocomplete="off">
+        <label class="wide">What’s the task?
+          <input name="task" type="text" maxlength="60" />
+        </label>
+        <fieldset>
+          <legend>What it takes today</legend>
+          <label>Minutes each time <input name="minutes" type="number" min="0" step="any" inputmode="decimal" /></label>
+          <label>Times
+            <span class="pair"><input name="times" type="number" min="0" step="any" inputmode="decimal" aria-label="Times" />
+              <select name="per" aria-label="How often"><option value="day">a day</option><option value="week">a week</option><option value="month">a month</option></select></span>
+          </label>
+          <label>People doing it <input name="people" type="number" min="0" step="1" inputmode="numeric" /></label>
+          <label>Cost of an hour
+            <span class="pair"><select name="currency" aria-label="Currency"><option>GBP</option><option>EUR</option><option>USD</option></select>
+              <input name="rate" type="number" min="0" step="any" inputmode="decimal" aria-label="Cost of an hour" /></span>
+          </label>
+        </fieldset>
+        <fieldset>
+          <legend>What automating it takes</legend>
+          <label class="wide">How much of the work could go? <output id="shareOut"></output>
+            <input name="share" type="range" min="0" max="100" step="5" />
+          </label>
+          <label>Cost to build <input name="build" type="number" min="0" step="any" inputmode="decimal" /></label>
+          <label>Running cost a month <input name="run" type="number" min="0" step="any" inputmode="decimal" /></label>
+        </fieldset>
+        <p class="note">Counts 46 working weeks a year and five days a week. Include tax and overheads in the hourly cost if you can.</p>
+      </form>
+      <section class="receipt" aria-live="polite">
+        <p class="task" id="task"></p>
+        <h2 id="verdict"></h2>
+        <p id="why"></p>
+        <dl id="rows"></dl>
+        <figure>
+          <svg id="chart" viewBox="0 0 400 170" role="img"></svg>
+          <figcaption>Money ahead or behind over three years</figcaption>
+        </figure>
+        <button type="button" id="copy">Copy a link to this</button>
+        <p class="cta">Want a second opinion on it? <a href="https://calendly.com/arthur-fox">Talk it through with me</a></p>
+      </section>
+    </main>
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>
