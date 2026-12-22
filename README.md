@@ -1,19 +1,19 @@
 # Worth Automating?
 
-See what a repetitive task costs each year, and how soon automating it would pay for itself.
+List your team’s repetitive tasks and see which are worth automating first.
 
 **Try it:** https://oma-afox.github.io/arthur-fox-consulting/experiments/worth-automating/
 
 ## How it works
 
-Fill in how long the task takes, how often it happens and what automating it would cost. The receipt shows the verdict, and it says no when the answer is no. The numbers are kept in the page address, so a copied link carries them. Nothing is sent anywhere.
+Each task gets a yearly cost, a verdict and a place in the ranking, and the verdict is no when the answer is no. It counts the time people spend checking the output, and shows what happens if you only save half as much as you hoped. The tasks are kept in the page address, so a copied link carries them. Nothing is sent anywhere. The example tasks use made-up numbers.
 
 ## Files
 
-Plain HTML, CSS and JavaScript. There is nothing to install or build.
+HTML, CSS and JavaScript. There is nothing to install or build.
 
-- `sums.js`: the arithmetic and the verdicts, with tests in `sums.test.mjs`.
-- `main.js`: the form, receipt and chart.
+- `sums.js`: the arithmetic, the verdicts and the link format, with tests in `sums.test.mjs`.
+- `main.js`: the list, form, receipt, chart and working-year squares.
 
 ## Run it
 
@@ -28,8 +28,7 @@ This repo has no website of its own. [arthur-fox-consulting](https://github.com/
 
 ## Next
 
-This is a first version. Ideas for making it better:
+Ideas for making it better:
 
-- Compare several tasks and rank them
-- Ready-made examples for sales, ops and finance
-- Allow for the time it takes to check the output
+- Download the list as a spreadsheet
+- A version for presenting to a client
